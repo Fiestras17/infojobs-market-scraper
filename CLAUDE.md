@@ -92,7 +92,8 @@ Fuera del alcance: recuperar el dato de provincias (PR aparte justo después) y 
 - 2026-11-28: **InfoJobs ha quitado el filtro de provincias de la barra lateral** (el HTML real solo trae
   `check-country`; no hay `check-province--*`). El scraper antiguo guardó 0 en las 4 provincias (0 falso);
   el nuevo parseo deja `null`. Pendiente: decidir cómo recuperar el dato (¿filtro tras elegir país? ¿otra
-  fuente en la página?) — tarea aparte de la fase 1. Marcar 2026-11-28 en el CSV como dato inválido en fase 2.
-- InfoJobs oculta los filtros con 0 resultados (p. ej. `workday--3` desaparece). En silver, un `null` en un
-  filtro que la página sí muestra en otros días puede ser un 0 real: distinguir "filtro ausente" de
-  "página rota" (p. ej. si faltan *todos* los de un grupo) en la fase 2.
+  fuente en la página?) — PR aparte tras la fase 2. El 0 falso del 2026-11-28 ya queda marcado
+  (`R03_grupo_a_cero` → veredicto `partial`, `invalid_groups: [province]`).
+- ~~Distinguir filtro oculto de página rota~~: resuelto en la fase 2. Algún `null` en un grupo presente →
+  `R05_filtro_oculto` (info, probable 0 real); todo el grupo `null` → `R04_grupo_ausente` (warning).
+  Silver decidirá si convierte el `null` de R05 en 0.
