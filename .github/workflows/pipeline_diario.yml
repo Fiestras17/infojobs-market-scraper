@@ -5,29 +5,39 @@ on:
     - cron: '0 2 * * *' # Se ejecuta todos los días a las 02:00 AM UTC
   workflow_dispatch:
 
+permissions:
+  contents: write # necesario para el auto-commit de los datos
+
+concurrency:
+  group: ingesta-diaria # nunca dos ingestas a la vez escribiendo en el repo
+  cancel-in-progress: false
+
 jobs:
   extraer-datos:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Descargar mi código
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Instalar Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.12'
+          cache: pip
 
       - name: Instalar librerías y navegadores
         run: |
           pip install -r requirements.txt
-          playwright install chromium
+          playwright install --with-deps chromium
 
+      # Escribe siempre un fichero bronze (también si hay captcha o error)
+      # y añade la fila al CSV legacy solo si la extracción es válida.
       - name: Ejecutar el Scraper
         run: python scraper.py
 
-      - name: Guardar el CSV en GitHub automáticamente
-        uses: stefanzweifel/git-auto-commit-action@v4
+      - name: Guardar bronze y CSV en GitHub automáticamente
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualización diaria: Histórico de ofertas"
-          file_pattern: "*.csv"
+          file_pattern: "*.csv data/bronze/**/*.json"

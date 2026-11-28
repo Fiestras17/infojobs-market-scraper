@@ -6,9 +6,10 @@ Este repositorio contiene un pipeline automatizado de extracción de datos dise�
 El proyecto representa la **Capa Bronce** dentro de una arquitectura Medallón, ingiriendo datos complejos y estructurándolos para su posterior análisis y limpieza en un entorno nube (PySpark/Spark SQL).
 
 ## 🚀 Arquitectura y Tecnologías
-* **Lenguaje:** Python 3.10
+* **Lenguaje:** Python 3.12
 * **Extracción (Scraping):** Playwright (Headless Browser)
-* **Transformación y Estructurado:** Pandas, JSON, Regex
+* **Parseo:** BeautifulSoup (función pura, testeable sin red), Regex
+* **Tests:** pytest
 * **Orquestación (CI/CD):** GitHub Actions
 
 ## ⚙️ Características Técnicas Destacadas
@@ -18,8 +19,30 @@ El proyecto representa la **Capa Bronce** dentro de una arquitectura Medallón, 
 3. **Manejo de Datos Anidados:** Extracción de múltiples variables categóricas (como el tipo de jornada o presencialidad) y su empaquetado en diccionarios JSON dentro de las celdas del CSV, preparándolas para un proceso de limpiado dinámico con PySpark/Spark SQL en la Capa Plata.
 4. **Implementación de tipo de contrato:** Obtención del tipo de contrato con posibilidad de hacer un PIVOT en la capa de plata.
 
+## 🥉 Capa Bronze
+Cada ejecución escribe un fichero JSON inmutable (nunca se sobrescribe), también si falla:
+
+```
+data/bronze/ingest_date=YYYY-MM-DD/run_<YYYYMMDDTHHMMSSZ>.json   # ejecuciones del scraper
+data/bronze/ingest_date=YYYY-MM-DD/run_backfill.json             # histórico migrado del CSV
+```
+
+Contiene metadatos (`schema_version`, `source`, `extracted_at`, `url`, `scraper_version`, `status`: ok/captcha/error),
+los textos tal cual (`raw_texts`) y los conteos parseados por ID de InfoJobs (`parsed`), con `null` si un dato
+no está en la página y **sin valores derivados** (esos se calculan en capas posteriores).
+
+```
+ingest/extract.py   # red (Playwright) -> HTML en memoria + estado
+ingest/parse.py     # HTML -> conteos (puro)
+ingest/bronze.py    # persistencia bronze
+ingest/legacy_csv.py# CSV histórico, se mantiene durante la migración
+scripts/backfill_bronze.py  # CSV -> bronze (idempotente)
+```
+
+Tests: `pip install -r requirements-dev.txt && pytest`
+
 ## 🔄 Orquestación
-El script está automatizado mediante un *cron job* en GitHub Actions (`.github/workflows/pipeline_diario.yml`) que levanta un contenedor Ubuntu diariamente, instala las dependencias, ejecuta el navegador fantasma y realiza un *auto-commit* inyectando el nuevo archivo `infojobs_historico_ofertas.csv` directamente en la rama principal.
+El script está automatizado mediante un *cron job* en GitHub Actions (`.github/workflows/pipeline_diario.yml`) que levanta un contenedor Ubuntu diariamente, instala las dependencias, ejecuta el navegador fantasma y realiza un *auto-commit* del fichero bronze de la ejecución y de `infojobs_historico_ofertas.csv` en la rama principal.
 
 ## 📂 Estructura de Datos (Esquema de Salida)
 El archivo resultante genera métricas diarias con el siguiente esquema:
