@@ -6,7 +6,7 @@ el informe se regenera entero desde bronze, así que el histórico se re-evalúa
 
 from pathlib import Path
 
-RULES_VERSION = 1
+RULES_VERSION = 2  # v2: R07_fuentes_discrepan y R08_provincias_incompletas (bronze v2)
 
 REPORT_PATH = Path("data/quality/validation_report.json")
 

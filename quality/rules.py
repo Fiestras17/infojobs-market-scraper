@@ -14,6 +14,8 @@ Severidades:
 from dataclasses import asdict, dataclass
 from datetime import date, timedelta
 
+from ingest.config import AGGREGATION_GROUPS
+from ingest.parse import aggregation_counts
 from quality import config
 
 ERROR = "error"
@@ -113,6 +115,46 @@ def r06_teletrabajo_descuadre(parsed: dict) -> list[Issue]:
     return []
 
 
+def r07_fuentes_discrepan(parsed: dict, raw_aggregation: dict | None) -> list[Issue]:
+    """Reconciliación: la barra lateral y el estado embebido son dos fuentes del mismo dato en la misma
+    página. Si no coinciden, una de las dos ha cambiado. Ambas omiten los filtros con 0 resultados,
+    así que una ausencia se compara como 0."""
+    if raw_aggregation is None:
+        return []
+    issues = []
+    for group in GROUPS:
+        if group in AGGREGATION_GROUPS or group not in raw_aggregation:
+            continue
+        counts = aggregation_counts(raw_aggregation, group)
+        diffs = {
+            fid: (value, counts.get(fid))
+            for fid, value in parsed[group].items()
+            if (value or 0) != (counts.get(fid) or 0)
+        }
+        if diffs:
+            detail = ", ".join(f"{fid}: barra={a} estado={b}" for fid, (a, b) in sorted(diffs.items()))
+            issues.append(Issue("R07_fuentes_discrepan", WARNING, f"{group}: {detail}", group))
+    return issues
+
+
+def r08_provincias_incompletas(parsed: dict, raw_aggregation: dict | None) -> list[Issue]:
+    """Cada oferta tiene exactamente una provincia: Σ de todas las provincias del estado embebido = total.
+    Si se cumple, una provincia ausente es un 0 real (silver podrá convertir ese null en 0)."""
+    if raw_aggregation is None or "province" not in raw_aggregation:
+        return []
+    s = sum(aggregation_counts(raw_aggregation, "province").values())
+    if s != parsed["total"]:
+        return [
+            Issue(
+                "R08_provincias_incompletas",
+                WARNING,
+                f"Σ de todas las provincias del estado embebido={s} frente a total={parsed['total']}",
+                "province",
+            )
+        ]
+    return []
+
+
 RECORD_RULES = (
     r01_filtro_gt_total,
     r02_suma_grupo_gt_total,
@@ -122,9 +164,17 @@ RECORD_RULES = (
     r06_teletrabajo_descuadre,
 )
 
+# Reglas que además necesitan el raw del estado embebido (bronze v2).
+AGGREGATION_RULES = (
+    r07_fuentes_discrepan,
+    r08_provincias_incompletas,
+)
 
-def check_record(parsed: dict) -> list[Issue]:
-    return [issue for rule in RECORD_RULES for issue in rule(parsed)]
+
+def check_record(parsed: dict, raw_aggregation: dict | None = None) -> list[Issue]:
+    issues = [issue for rule in RECORD_RULES for issue in rule(parsed)]
+    issues += [issue for rule in AGGREGATION_RULES for issue in rule(parsed, raw_aggregation)]
+    return issues
 
 
 # --------------------------------------------------------------------------- de la serie
