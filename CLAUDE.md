@@ -24,14 +24,14 @@ ingesta → bronze/raw → validación → Postgres → dbt → orquestación �
 
 ## Fases
 
-1. **Ingesta + capa bronze** (en curso, plan aprobado; rama `feature/fase-1-bronze`)
-2. Validación y calidad de datos
+1. **Ingesta + capa bronze** — terminada (PR #1)
+2. **Validación y calidad de datos** (en curso, plan aprobado; rama `feature/fase-2-calidad`)
 3. Carga en Postgres (en Docker)
 4. Modelado con dbt
 5. Orquestación
 6. API / dashboard
 
-### Fase 1: ingesta y capa bronze (raw) — plan aprobado
+### Fase 1: ingesta y capa bronze (raw) — terminada
 
 Separar la extracción del almacenamiento: guardar lo extraído tal cual, sin modificar e inmutable.
 
@@ -59,9 +59,36 @@ Separar la extracción del almacenamiento: guardar lo extraído tal cual, sin mo
 Conceptos: arquitectura medallion, inmutabilidad del raw, raw sin derivados, `null` vs 0 falso,
 observabilidad de fallos, idempotencia del backfill vs bronze append-only, separación de responsabilidades.
 
+### Fase 2: validación y calidad de datos — plan aprobado
+
+Paquete `quality/` que **lee bronze y nunca lo modifica**. Reglas calibradas con el histórico real.
+
+1. **Contrato** (`quality/contract.py`, Pydantic v2, modo estricto) del registro `schema_version: 1`: tipos,
+   enumerados, conteos `int ≥ 0 | null`, claves de filtro conocidas y reglas condicionales
+   (`status=ok` ⇒ `parsed.total`; `source=scraper` ⇒ `extracted_at`; `status≠ok` ⇒ `parsed=null`).
+   Además, la ruta debe ser coherente con el contenido (partición y nombre del fichero).
+2. **Reglas** (`quality/rules.py`), funciones puras que devuelven `Issue(rule_id, severity, group, message)`:
+   - Por registro: `R01_filtro_gt_total`, `R02_suma_grupo_gt_total`, `R03_grupo_a_cero` (0 falso, error de grupo),
+     `R04_grupo_ausente` (warning), `R05_filtro_oculto` (info), `R06_teletrabajo_descuadre` (warning, tolerancia
+     máx(3, 5 %)).
+   - Serie: `S01_hueco` (warning), `S02_sin_cambios` (info; domingo/lunes = fin de semana), `S03_salto_total`
+     (warning, >30 %), `S04_varias_ok_mismo_dia` (info).
+   - Operativa (solo en el gate, depende de la hora actual): `S05_frescura` (>36 h sin ejecución ok del scraper).
+3. **Veredicto por registro**: `valid` / `valid_with_warnings` / `partial` (grupo inválido → null en silver) /
+   `invalid` (cuarentena) / `failed_run` (captcha/error). La cuarentena es un veredicto, no se mueven ficheros.
+4. **Informe** `data/quality/validation_report.json`: derivado y determinista (se regenera entero desde bronze),
+   con veredictos, issues por día y métricas (tasa de éxito del scraper).
+5. **CLI** `python -m quality.validate [--gate]`; resumen Markdown en `$GITHUB_STEP_SUMMARY`.
+   Workflow: scraper → validar → commit (bronze + CSV + informe) → gate. El gate falla el job (email de GitHub)
+   si la última ejecución del scraper es `invalid`/`failed_run` o si salta la frescura. Primero se guarda, luego se avisa.
+6. Tests por regla, veredictos, determinismo y regresión sobre el histórico real. README con el catálogo de reglas.
+
+Fuera del alcance: recuperar el dato de provincias (PR aparte justo después) y aplicar los veredictos (fases 3–4).
+
 ## Observaciones pendientes
 
-- En el CSV, 2026-07-25 y 2026-07-26 tienen valores idénticos: posible día repetido. Revisarlo en la fase 2 (validación).
+- ~~2026-07-25 y 2026-07-26 idénticos~~: resuelto. Hay 12 días idénticos al anterior, todos domingo o lunes
+  (el cron de las 02:00 UTC captura el fin de semana, sin ofertas nuevas). Es dato real → `S02_sin_cambios` (info).
 - 2026-11-28: **InfoJobs ha quitado el filtro de provincias de la barra lateral** (el HTML real solo trae
   `check-country`; no hay `check-province--*`). El scraper antiguo guardó 0 en las 4 provincias (0 falso);
   el nuevo parseo deja `null`. Pendiente: decidir cómo recuperar el dato (¿filtro tras elegir país? ¿otra
