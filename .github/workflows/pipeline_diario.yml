@@ -36,8 +36,20 @@ jobs:
       - name: Ejecutar el Scraper
         run: python scraper.py
 
-      - name: Guardar bronze y CSV en GitHub automáticamente
+      # Regenera el informe de calidad desde bronze (no modifica bronze).
+      - name: Validar calidad de datos
+        if: ${{ !cancelled() }}
+        run: python -m quality.validate
+
+      # Primero se guarda (también si la validación ha fallado): el dato y su fallo nunca se pierden.
+      - name: Guardar bronze, CSV e informe de calidad en GitHub automáticamente
+        if: ${{ !cancelled() }}
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Actualización diaria: Histórico de ofertas"
-          file_pattern: "*.csv data/bronze/**/*.json"
+          file_pattern: "*.csv data/bronze/**/*.json data/quality/*.json"
+
+      # Después se avisa: si la ejecución de hoy no es válida o los datos no son frescos,
+      # el job falla y GitHub envía un email. El resumen queda en la pestaña Actions.
+      - name: Gate de calidad
+        run: python -m quality.validate --gate
