@@ -5,6 +5,10 @@ Ruta: data/bronze/ingest_date=YYYY-MM-DD/run_<YYYYMMDDTHHMMSSZ>.json
 - Particionado tipo Hive (`clave=valor`) para que motores como Spark/DuckDB lo lean por partición.
 - Escritura en modo exclusivo ("x"): si el fichero existe, falla en vez de sobrescribir.
 - Se guardan también las ejecuciones fallidas (captcha/error): son información de calidad.
+
+Versiones del esquema (los ficheros antiguos nunca se reescriben; el lector acepta todas):
+- v1: metadatos + raw_texts + parsed.
+- v2: añade `raw_aggregation` (facetas del estado embebido de la página, tal cual).
 """
 
 import json
@@ -13,7 +17,7 @@ import subprocess
 from datetime import datetime
 from pathlib import Path
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 BRONZE_DIR = Path("data/bronze")
 
 SOURCE_SCRAPER = "scraper"
@@ -43,6 +47,7 @@ def build_record(
     error: str | None = None,
     raw_texts: dict | None = None,
     parsed: dict | None = None,
+    raw_aggregation: dict | None = None,
     version: str | None = None,
 ) -> dict:
     return {
@@ -56,6 +61,7 @@ def build_record(
         "error": error,
         "raw_texts": raw_texts,
         "parsed": parsed,
+        "raw_aggregation": raw_aggregation,
     }
 
 

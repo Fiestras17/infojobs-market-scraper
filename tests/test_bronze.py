@@ -34,6 +34,7 @@ def test_record_content(tmp_path):
     assert record["scraper_version"] == "abc123"
     assert record["status"] == "ok"
     assert record["error"] is None
+    assert record["raw_aggregation"] is None
 
 
 def test_bronze_is_immutable(tmp_path):
