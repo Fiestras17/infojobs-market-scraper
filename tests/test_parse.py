@@ -4,7 +4,9 @@ import pytest
 
 from ingest.parse import clean_count, parse, parse_total
 
-FIXTURE = Path(__file__).parent / "fixtures" / "infojobs_resultados.html"
+FIXTURES = Path(__file__).parent / "fixtures"
+FIXTURE = FIXTURES / "infojobs_resultados_sintetico.html"
+REAL_FIXTURE = FIXTURES / "infojobs_resultados_real_2026-11-28.html"
 
 
 @pytest.mark.parametrize(
@@ -80,3 +82,21 @@ def test_parse_empty_page():
     raw_texts, parsed = parse("<html><body></body></html>")
     assert parsed["total"] is None
     assert all(v is None for v in raw_texts.values())
+
+
+# --- Captura real (2026-11-28), recortada a h1 + barra lateral ---
+
+
+def test_parse_real_page():
+    raw_texts, parsed = parse(REAL_FIXTURE.read_text(encoding="utf-8"))
+    assert raw_texts["total"] == "124 ofertas de data engineer en todas las ubicaciones"
+    assert raw_texts["check-teleworking--3"] == "( 61 )"
+    assert parsed == {
+        "total": 124,
+        # InfoJobs retiró el filtro de provincias: null, no un 0 falso.
+        "province": {"33": None, "9": None, "49": None, "34": None},
+        "teleworking": {"3": 61, "2": 36, "1": 13, "4": 14},
+        # workday--3 no se muestra (InfoJobs oculta los filtros sin resultados).
+        "workday": {"1": 122, "10": 1, "3": None, "5": 1},
+        "contractType": {"1": 120},
+    }
