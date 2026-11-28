@@ -1,0 +1,2023 @@
+{
+  "rules_version": 1,
+  "summary": {
+    "records": 127,
+    "records_by_source": {
+      "backfill_csv": 127
+    },
+    "records_by_verdict": {
+      "partial": 1,
+      "valid": 126
+    },
+    "scraper_runs_by_status": {},
+    "scraper_success_rate": null,
+    "days": 127,
+    "days_without_valid_data": 0,
+    "issues_by_rule": {
+      "R03_grupo_a_cero": 1,
+      "S02_sin_cambios": 12
+    }
+  },
+  "records": [
+    {
+      "path": "ingest_date=2026-07-25/run_backfill.json",
+      "ingest_date": "2026-07-25",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-26/run_backfill.json",
+      "ingest_date": "2026-07-26",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-27/run_backfill.json",
+      "ingest_date": "2026-07-27",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-28/run_backfill.json",
+      "ingest_date": "2026-07-28",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-29/run_backfill.json",
+      "ingest_date": "2026-07-29",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-30/run_backfill.json",
+      "ingest_date": "2026-07-30",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-07-31/run_backfill.json",
+      "ingest_date": "2026-07-31",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-01/run_backfill.json",
+      "ingest_date": "2026-08-01",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-02/run_backfill.json",
+      "ingest_date": "2026-08-02",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-03/run_backfill.json",
+      "ingest_date": "2026-08-03",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-04/run_backfill.json",
+      "ingest_date": "2026-08-04",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-05/run_backfill.json",
+      "ingest_date": "2026-08-05",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-06/run_backfill.json",
+      "ingest_date": "2026-08-06",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-07/run_backfill.json",
+      "ingest_date": "2026-08-07",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-08/run_backfill.json",
+      "ingest_date": "2026-08-08",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-09/run_backfill.json",
+      "ingest_date": "2026-08-09",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-10/run_backfill.json",
+      "ingest_date": "2026-08-10",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-11/run_backfill.json",
+      "ingest_date": "2026-08-11",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-12/run_backfill.json",
+      "ingest_date": "2026-08-12",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-13/run_backfill.json",
+      "ingest_date": "2026-08-13",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-14/run_backfill.json",
+      "ingest_date": "2026-08-14",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-15/run_backfill.json",
+      "ingest_date": "2026-08-15",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-16/run_backfill.json",
+      "ingest_date": "2026-08-16",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-17/run_backfill.json",
+      "ingest_date": "2026-08-17",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-18/run_backfill.json",
+      "ingest_date": "2026-08-18",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-19/run_backfill.json",
+      "ingest_date": "2026-08-19",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-20/run_backfill.json",
+      "ingest_date": "2026-08-20",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-21/run_backfill.json",
+      "ingest_date": "2026-08-21",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-22/run_backfill.json",
+      "ingest_date": "2026-08-22",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-23/run_backfill.json",
+      "ingest_date": "2026-08-23",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-24/run_backfill.json",
+      "ingest_date": "2026-08-24",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-25/run_backfill.json",
+      "ingest_date": "2026-08-25",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-26/run_backfill.json",
+      "ingest_date": "2026-08-26",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-27/run_backfill.json",
+      "ingest_date": "2026-08-27",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-28/run_backfill.json",
+      "ingest_date": "2026-08-28",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-29/run_backfill.json",
+      "ingest_date": "2026-08-29",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-30/run_backfill.json",
+      "ingest_date": "2026-08-30",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-08-31/run_backfill.json",
+      "ingest_date": "2026-08-31",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-01/run_backfill.json",
+      "ingest_date": "2026-09-01",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-02/run_backfill.json",
+      "ingest_date": "2026-09-02",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-03/run_backfill.json",
+      "ingest_date": "2026-09-03",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-04/run_backfill.json",
+      "ingest_date": "2026-09-04",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-05/run_backfill.json",
+      "ingest_date": "2026-09-05",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-06/run_backfill.json",
+      "ingest_date": "2026-09-06",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-07/run_backfill.json",
+      "ingest_date": "2026-09-07",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-08/run_backfill.json",
+      "ingest_date": "2026-09-08",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-09/run_backfill.json",
+      "ingest_date": "2026-09-09",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-10/run_backfill.json",
+      "ingest_date": "2026-09-10",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-11/run_backfill.json",
+      "ingest_date": "2026-09-11",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-12/run_backfill.json",
+      "ingest_date": "2026-09-12",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-13/run_backfill.json",
+      "ingest_date": "2026-09-13",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-14/run_backfill.json",
+      "ingest_date": "2026-09-14",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-15/run_backfill.json",
+      "ingest_date": "2026-09-15",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-16/run_backfill.json",
+      "ingest_date": "2026-09-16",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-17/run_backfill.json",
+      "ingest_date": "2026-09-17",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-18/run_backfill.json",
+      "ingest_date": "2026-09-18",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-19/run_backfill.json",
+      "ingest_date": "2026-09-19",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-20/run_backfill.json",
+      "ingest_date": "2026-09-20",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-21/run_backfill.json",
+      "ingest_date": "2026-09-21",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-22/run_backfill.json",
+      "ingest_date": "2026-09-22",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-23/run_backfill.json",
+      "ingest_date": "2026-09-23",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-24/run_backfill.json",
+      "ingest_date": "2026-09-24",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-25/run_backfill.json",
+      "ingest_date": "2026-09-25",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-26/run_backfill.json",
+      "ingest_date": "2026-09-26",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-27/run_backfill.json",
+      "ingest_date": "2026-09-27",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-28/run_backfill.json",
+      "ingest_date": "2026-09-28",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-29/run_backfill.json",
+      "ingest_date": "2026-09-29",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-09-30/run_backfill.json",
+      "ingest_date": "2026-09-30",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-01/run_backfill.json",
+      "ingest_date": "2026-10-01",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-02/run_backfill.json",
+      "ingest_date": "2026-10-02",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-03/run_backfill.json",
+      "ingest_date": "2026-10-03",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-04/run_backfill.json",
+      "ingest_date": "2026-10-04",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-05/run_backfill.json",
+      "ingest_date": "2026-10-05",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-06/run_backfill.json",
+      "ingest_date": "2026-10-06",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-07/run_backfill.json",
+      "ingest_date": "2026-10-07",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-08/run_backfill.json",
+      "ingest_date": "2026-10-08",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-09/run_backfill.json",
+      "ingest_date": "2026-10-09",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-10/run_backfill.json",
+      "ingest_date": "2026-10-10",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-11/run_backfill.json",
+      "ingest_date": "2026-10-11",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-12/run_backfill.json",
+      "ingest_date": "2026-10-12",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-13/run_backfill.json",
+      "ingest_date": "2026-10-13",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-14/run_backfill.json",
+      "ingest_date": "2026-10-14",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-15/run_backfill.json",
+      "ingest_date": "2026-10-15",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-16/run_backfill.json",
+      "ingest_date": "2026-10-16",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-17/run_backfill.json",
+      "ingest_date": "2026-10-17",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-18/run_backfill.json",
+      "ingest_date": "2026-10-18",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-19/run_backfill.json",
+      "ingest_date": "2026-10-19",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-20/run_backfill.json",
+      "ingest_date": "2026-10-20",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-21/run_backfill.json",
+      "ingest_date": "2026-10-21",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-22/run_backfill.json",
+      "ingest_date": "2026-10-22",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-23/run_backfill.json",
+      "ingest_date": "2026-10-23",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-24/run_backfill.json",
+      "ingest_date": "2026-10-24",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-25/run_backfill.json",
+      "ingest_date": "2026-10-25",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-26/run_backfill.json",
+      "ingest_date": "2026-10-26",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-27/run_backfill.json",
+      "ingest_date": "2026-10-27",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-28/run_backfill.json",
+      "ingest_date": "2026-10-28",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-29/run_backfill.json",
+      "ingest_date": "2026-10-29",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-30/run_backfill.json",
+      "ingest_date": "2026-10-30",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-10-31/run_backfill.json",
+      "ingest_date": "2026-10-31",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-01/run_backfill.json",
+      "ingest_date": "2026-11-01",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-02/run_backfill.json",
+      "ingest_date": "2026-11-02",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-03/run_backfill.json",
+      "ingest_date": "2026-11-03",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-04/run_backfill.json",
+      "ingest_date": "2026-11-04",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-05/run_backfill.json",
+      "ingest_date": "2026-11-05",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-06/run_backfill.json",
+      "ingest_date": "2026-11-06",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-07/run_backfill.json",
+      "ingest_date": "2026-11-07",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-08/run_backfill.json",
+      "ingest_date": "2026-11-08",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-09/run_backfill.json",
+      "ingest_date": "2026-11-09",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-10/run_backfill.json",
+      "ingest_date": "2026-11-10",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-11/run_backfill.json",
+      "ingest_date": "2026-11-11",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-12/run_backfill.json",
+      "ingest_date": "2026-11-12",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-13/run_backfill.json",
+      "ingest_date": "2026-11-13",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-14/run_backfill.json",
+      "ingest_date": "2026-11-14",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-15/run_backfill.json",
+      "ingest_date": "2026-11-15",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-16/run_backfill.json",
+      "ingest_date": "2026-11-16",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-17/run_backfill.json",
+      "ingest_date": "2026-11-17",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-18/run_backfill.json",
+      "ingest_date": "2026-11-18",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-19/run_backfill.json",
+      "ingest_date": "2026-11-19",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-20/run_backfill.json",
+      "ingest_date": "2026-11-20",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-21/run_backfill.json",
+      "ingest_date": "2026-11-21",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-22/run_backfill.json",
+      "ingest_date": "2026-11-22",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-23/run_backfill.json",
+      "ingest_date": "2026-11-23",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-24/run_backfill.json",
+      "ingest_date": "2026-11-24",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-25/run_backfill.json",
+      "ingest_date": "2026-11-25",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-26/run_backfill.json",
+      "ingest_date": "2026-11-26",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-27/run_backfill.json",
+      "ingest_date": "2026-11-27",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": []
+    },
+    {
+      "path": "ingest_date=2026-11-28/run_backfill.json",
+      "ingest_date": "2026-11-28",
+      "source": "backfill_csv",
+      "status": "ok",
+      "extracted_at": null,
+      "verdict": "partial",
+      "invalid_groups": [
+        "province"
+      ],
+      "issues": [
+        {
+          "rule_id": "R03_grupo_a_cero",
+          "severity": "error",
+          "message": "todos los valores de province son 0 con total=124 (0 falso)",
+          "group": "province"
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-07-25",
+      "selected_record": "ingest_date=2026-07-25/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-07-26",
+      "selected_record": "ingest_date=2026-07-26/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "selected_record": "ingest_date=2026-07-27/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-07-28",
+      "selected_record": "ingest_date=2026-07-28/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-07-29",
+      "selected_record": "ingest_date=2026-07-29/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-07-30",
+      "selected_record": "ingest_date=2026-07-30/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-07-31",
+      "selected_record": "ingest_date=2026-07-31/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-01",
+      "selected_record": "ingest_date=2026-08-01/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-02",
+      "selected_record": "ingest_date=2026-08-02/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-03",
+      "selected_record": "ingest_date=2026-08-03/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-08-04",
+      "selected_record": "ingest_date=2026-08-04/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-05",
+      "selected_record": "ingest_date=2026-08-05/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-06",
+      "selected_record": "ingest_date=2026-08-06/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-07",
+      "selected_record": "ingest_date=2026-08-07/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-08",
+      "selected_record": "ingest_date=2026-08-08/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-09",
+      "selected_record": "ingest_date=2026-08-09/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-10",
+      "selected_record": "ingest_date=2026-08-10/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-11",
+      "selected_record": "ingest_date=2026-08-11/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-12",
+      "selected_record": "ingest_date=2026-08-12/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-13",
+      "selected_record": "ingest_date=2026-08-13/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-14",
+      "selected_record": "ingest_date=2026-08-14/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-15",
+      "selected_record": "ingest_date=2026-08-15/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-16",
+      "selected_record": "ingest_date=2026-08-16/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-17",
+      "selected_record": "ingest_date=2026-08-17/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-18",
+      "selected_record": "ingest_date=2026-08-18/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-19",
+      "selected_record": "ingest_date=2026-08-19/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-20",
+      "selected_record": "ingest_date=2026-08-20/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-21",
+      "selected_record": "ingest_date=2026-08-21/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-22",
+      "selected_record": "ingest_date=2026-08-22/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-23",
+      "selected_record": "ingest_date=2026-08-23/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "selected_record": "ingest_date=2026-08-24/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "selected_record": "ingest_date=2026-08-25/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-26",
+      "selected_record": "ingest_date=2026-08-26/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-27",
+      "selected_record": "ingest_date=2026-08-27/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-28",
+      "selected_record": "ingest_date=2026-08-28/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-29",
+      "selected_record": "ingest_date=2026-08-29/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-08-30",
+      "selected_record": "ingest_date=2026-08-30/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "selected_record": "ingest_date=2026-08-31/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-01",
+      "selected_record": "ingest_date=2026-09-01/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-02",
+      "selected_record": "ingest_date=2026-09-02/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-03",
+      "selected_record": "ingest_date=2026-09-03/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-04",
+      "selected_record": "ingest_date=2026-09-04/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-05",
+      "selected_record": "ingest_date=2026-09-05/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-06",
+      "selected_record": "ingest_date=2026-09-06/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-07",
+      "selected_record": "ingest_date=2026-09-07/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-08",
+      "selected_record": "ingest_date=2026-09-08/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-09",
+      "selected_record": "ingest_date=2026-09-09/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-10",
+      "selected_record": "ingest_date=2026-09-10/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-11",
+      "selected_record": "ingest_date=2026-09-11/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-12",
+      "selected_record": "ingest_date=2026-09-12/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-13",
+      "selected_record": "ingest_date=2026-09-13/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-14",
+      "selected_record": "ingest_date=2026-09-14/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "selected_record": "ingest_date=2026-09-15/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-16",
+      "selected_record": "ingest_date=2026-09-16/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-17",
+      "selected_record": "ingest_date=2026-09-17/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-18",
+      "selected_record": "ingest_date=2026-09-18/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-19",
+      "selected_record": "ingest_date=2026-09-19/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-20",
+      "selected_record": "ingest_date=2026-09-20/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-21",
+      "selected_record": "ingest_date=2026-09-21/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-22",
+      "selected_record": "ingest_date=2026-09-22/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-23",
+      "selected_record": "ingest_date=2026-09-23/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-24",
+      "selected_record": "ingest_date=2026-09-24/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-25",
+      "selected_record": "ingest_date=2026-09-25/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-26",
+      "selected_record": "ingest_date=2026-09-26/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-27",
+      "selected_record": "ingest_date=2026-09-27/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "selected_record": "ingest_date=2026-09-28/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-29",
+      "selected_record": "ingest_date=2026-09-29/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-09-30",
+      "selected_record": "ingest_date=2026-09-30/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-01",
+      "selected_record": "ingest_date=2026-10-01/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-02",
+      "selected_record": "ingest_date=2026-10-02/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-03",
+      "selected_record": "ingest_date=2026-10-03/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-04",
+      "selected_record": "ingest_date=2026-10-04/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "selected_record": "ingest_date=2026-10-05/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-06",
+      "selected_record": "ingest_date=2026-10-06/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-07",
+      "selected_record": "ingest_date=2026-10-07/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-08",
+      "selected_record": "ingest_date=2026-10-08/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-09",
+      "selected_record": "ingest_date=2026-10-09/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-10",
+      "selected_record": "ingest_date=2026-10-10/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-11",
+      "selected_record": "ingest_date=2026-10-11/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "selected_record": "ingest_date=2026-10-12/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "selected_record": "ingest_date=2026-10-13/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-14",
+      "selected_record": "ingest_date=2026-10-14/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-15",
+      "selected_record": "ingest_date=2026-10-15/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-16",
+      "selected_record": "ingest_date=2026-10-16/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-17",
+      "selected_record": "ingest_date=2026-10-17/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-18",
+      "selected_record": "ingest_date=2026-10-18/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-19",
+      "selected_record": "ingest_date=2026-10-19/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-20",
+      "selected_record": "ingest_date=2026-10-20/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-21",
+      "selected_record": "ingest_date=2026-10-21/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-22",
+      "selected_record": "ingest_date=2026-10-22/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-23",
+      "selected_record": "ingest_date=2026-10-23/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-24",
+      "selected_record": "ingest_date=2026-10-24/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-25",
+      "selected_record": "ingest_date=2026-10-25/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-26",
+      "selected_record": "ingest_date=2026-10-26/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "selected_record": "ingest_date=2026-10-27/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-28",
+      "selected_record": "ingest_date=2026-10-28/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-29",
+      "selected_record": "ingest_date=2026-10-29/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-30",
+      "selected_record": "ingest_date=2026-10-30/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-10-31",
+      "selected_record": "ingest_date=2026-10-31/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-01",
+      "selected_record": "ingest_date=2026-11-01/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-02",
+      "selected_record": "ingest_date=2026-11-02/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-03",
+      "selected_record": "ingest_date=2026-11-03/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-04",
+      "selected_record": "ingest_date=2026-11-04/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-05",
+      "selected_record": "ingest_date=2026-11-05/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-06",
+      "selected_record": "ingest_date=2026-11-06/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-07",
+      "selected_record": "ingest_date=2026-11-07/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-08",
+      "selected_record": "ingest_date=2026-11-08/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-09",
+      "selected_record": "ingest_date=2026-11-09/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-10",
+      "selected_record": "ingest_date=2026-11-10/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-11",
+      "selected_record": "ingest_date=2026-11-11/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-12",
+      "selected_record": "ingest_date=2026-11-12/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-13",
+      "selected_record": "ingest_date=2026-11-13/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-14",
+      "selected_record": "ingest_date=2026-11-14/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-15",
+      "selected_record": "ingest_date=2026-11-15/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-16",
+      "selected_record": "ingest_date=2026-11-16/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-17",
+      "selected_record": "ingest_date=2026-11-17/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-18",
+      "selected_record": "ingest_date=2026-11-18/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-19",
+      "selected_record": "ingest_date=2026-11-19/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-20",
+      "selected_record": "ingest_date=2026-11-20/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-21",
+      "selected_record": "ingest_date=2026-11-21/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-22",
+      "selected_record": "ingest_date=2026-11-22/run_backfill.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (captura del fin de semana, esperable)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "selected_record": "ingest_date=2026-11-23/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-24",
+      "selected_record": "ingest_date=2026-11-24/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-25",
+      "selected_record": "ingest_date=2026-11-25/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-26",
+      "selected_record": "ingest_date=2026-11-26/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-27",
+      "selected_record": "ingest_date=2026-11-27/run_backfill.json",
+      "issues": []
+    },
+    {
+      "date": "2026-11-28",
+      "selected_record": "ingest_date=2026-11-28/run_backfill.json",
+      "issues": []
+    }
+  ]
+}
