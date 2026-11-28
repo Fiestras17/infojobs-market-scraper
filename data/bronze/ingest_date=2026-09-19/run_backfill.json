@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "source": "backfill_csv",
+  "extracted_at": null,
+  "url": "https://www.infojobs.net/ofertas-trabajo/data-engineer",
+  "final_url": null,
+  "scraper_version": "legacy_csv",
+  "status": "ok",
+  "error": null,
+  "raw_texts": null,
+  "parsed": {
+    "total": 103,
+    "province": {
+      "33": 66,
+      "9": 17,
+      "49": 8,
+      "34": 2
+    },
+    "teleworking": {
+      "3": 55,
+      "2": 36,
+      "1": 5,
+      "4": 6
+    },
+    "workday": {
+      "1": 99,
+      "10": 0,
+      "3": 0,
+      "5": 0
+    },
+    "contractType": {
+      "1": 96
+    }
+  }
+}
