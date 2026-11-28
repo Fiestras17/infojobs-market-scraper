@@ -9,6 +9,11 @@ Las etiquetas se mantienen aquí solo para generar el CSV legacy y para el backf
 SEARCH_URL = "https://www.infojobs.net/ofertas-trabajo/data-engineer"
 
 # filtro de InfoJobs -> {id: etiqueta}
+# Grupos que se leen del estado embebido de la página (`window.__INITIAL_PROPS__.aggregation`)
+# en lugar de la barra lateral. Desde 2026-11-28 InfoJobs no muestra el filtro de provincias,
+# pero sigue enviando sus conteos en ese JSON.
+AGGREGATION_GROUPS = ("province",)
+
 FILTERS: dict[str, dict[str, str]] = {
     "province": {
         "33": "Madrid",

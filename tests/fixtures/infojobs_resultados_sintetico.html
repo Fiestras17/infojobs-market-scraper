@@ -1,19 +1,15 @@
 <!doctype html>
 <!--
   Fixture mínima escrita a mano que imita la estructura de la página de resultados de InfoJobs
-  (encabezado + contadores de la barra lateral). Sustituible por una captura real (page.content()).
-  Málaga (province--34) y workday--5 no aparecen a propósito: deben parsearse como None, no como 0.
+  (encabezado + contadores de la barra lateral + estado embebido window.__INITIAL_PROPS__).
+  Las provincias solo están en el estado embebido, como en la página real desde 2026-11-28.
+  Málaga (province 34) y workday--5 no aparecen a propósito: deben parsearse como None, no como 0.
 -->
 <html lang="es">
 <head><meta charset="utf-8"><title>Ofertas de trabajo de data engineer</title></head>
 <body>
   <h1 id="main-heading">1.450 ofertas de trabajo de data engineer</h1>
   <aside>
-    <ul>
-      <li><input id="check-province--33" type="checkbox"><label for="check-province--33">Madrid <span class="ij-SidebarFilter-filter-label-count">(1.020)</span></label></li>
-      <li><input id="check-province--9" type="checkbox"><label for="check-province--9">Barcelona <span class="ij-SidebarFilter-filter-label-count">(210)</span></label></li>
-      <li><input id="check-province--49" type="checkbox"><label for="check-province--49">Valencia/València <span class="ij-SidebarFilter-filter-label-count">(45)</span></label></li>
-    </ul>
     <ul>
       <li><label for="check-teleworking--3">Híbrido <span class="ij-SidebarFilter-filter-label-count">(700)</span></label></li>
       <li><label for="check-teleworking--2">Solo teletrabajo <span class="ij-SidebarFilter-filter-label-count">(500)</span></label></li>
@@ -29,5 +25,6 @@
       <li><label for="check-contractType--1">Indefinido <span class="ij-SidebarFilter-filter-label-count">(1.300)</span></label></li>
     </ul>
   </aside>
+  <script>window.__INITIAL_PROPS__ = JSON.parse("{\"aggregation\":{\"province\":[{\"value\":\"33\",\"label\":\"Madrid\",\"count\":1020},{\"value\":\"9\",\"label\":\"Barcelona\",\"count\":210},{\"value\":\"49\",\"label\":\"Valencia/València\",\"count\":45},{\"value\":\"43\",\"label\":\"Sevilla\",\"count\":175}]}}");</script>
 </body>
 </html>

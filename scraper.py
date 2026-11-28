@@ -13,12 +13,15 @@ from ingest.parse import parse
 def run() -> None:
     capture = extract(SEARCH_URL)
 
-    raw_texts, parsed = None, None
+    raw_texts, parsed, raw_aggregation = None, None, None
     status, error = capture.status, capture.error
     if capture.status == STATUS_OK:
-        raw_texts, parsed = parse(capture.html)
+        raw_texts, parsed, raw_aggregation = parse(capture.html)
         if parsed["total"] is None:
+            # Ejecución fallida: se conservan los raw (sirven para depurar), pero no hay `parsed`
+            # (contrato: status≠ok ⇒ parsed=null).
             status, error = STATUS_ERROR, "No se encontró el total de ofertas (h1#main-heading)"
+            parsed = None
 
     record = build_record(
         source=SOURCE_SCRAPER,
@@ -29,6 +32,7 @@ def run() -> None:
         error=error,
         raw_texts=raw_texts,
         parsed=parsed,
+        raw_aggregation=raw_aggregation,
     )
     path = write_run(record, capture.extracted_at)
     print(f"Bronze: {path} (status={status})")

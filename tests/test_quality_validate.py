@@ -147,3 +147,21 @@ def test_real_history_regression():
 
     # Ningún registro del histórico rompe el contrato.
     assert report["summary"]["records_by_verdict"].get("invalid", 0) == 0
+
+
+def test_real_page_v2_record_is_valid(tmp_path):
+    from ingest.bronze import build_record, write_run
+    from ingest.parse import parse
+
+    html = (Path(__file__).parent / "fixtures" / "infojobs_resultados_real_2026-11-28.html").read_text(encoding="utf-8")
+    raw_texts, parsed, raw_aggregation = parse(html)
+    when = utc(2026, 11, 29, 2, 0, 13)
+    record = build_record(
+        source="scraper", url="https://example.test", status="ok", extracted_at=when,
+        raw_texts=raw_texts, parsed=parsed, raw_aggregation=raw_aggregation, version="abc123",
+    )
+    write_run(record, when, base_dir=tmp_path)
+    [result] = load_results(tmp_path)
+    assert result.verdict == "valid"
+    # Solo la observación esperada (workday 3 oculto); R07 y R08 no saltan: las fuentes cuadran.
+    assert [i.rule_id for i in result.issues] == ["R05_filtro_oculto"]

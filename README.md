@@ -32,6 +32,19 @@ Contiene metadatos (`schema_version`, `source`, `extracted_at`, `url`, `scraper_
 los textos tal cual (`raw_texts`) y los conteos parseados por ID de InfoJobs (`parsed`), con `null` si un dato
 no está en la página y **sin valores derivados** (esos se calculan en capas posteriores).
 
+**Dos fuentes dentro de la misma página.** Desde el 2026-11-28 InfoJobs no muestra el filtro de provincias en la
+barra lateral, pero la página sigue enviando los conteos de todas las facetas en su estado embebido
+(`window.__INITIAL_PROPS__.aggregation`). Las provincias se leen de ahí (todas, no solo las 4 de `config.py`:
+Σ provincias = total); el resto de filtros sigue saliendo de la barra lateral. Si el estado embebido cambia
+de formato, las provincias quedan a `null` y el resto de la ingesta sigue funcionando (degradación controlada).
+
+**Versiones del esquema** (bronze es inmutable: los ficheros antiguos no se migran, el lector acepta todas):
+
+| `schema_version` | Cambios |
+|---|---|
+| 1 | Metadatos + `raw_texts` + `parsed` |
+| 2 | Añade `raw_aggregation`: las facetas del estado embebido tal cual (provincias, ciudades, categorías…) |
+
 ```
 ingest/extract.py   # red (Playwright) -> HTML en memoria + estado
 ingest/parse.py     # HTML -> conteos (puro)
@@ -51,7 +64,7 @@ python -m quality.validate          # genera el informe
 python -m quality.validate --gate   # además, exit 1 si la última ejecución no es válida o los datos no son frescos
 ```
 
-**Contrato** (`quality/contract.py`, Pydantic en modo estricto): tipos, enumerados, conteos `int ≥ 0 | null`,
+**Contrato** (`quality/contract.py`, Pydantic en modo estricto, v1 y v2 por unión discriminada): tipos, enumerados, conteos `int ≥ 0 | null`,
 IDs de filtro conocidos y reglas condicionales (`status=ok` ⇒ hay total; `source=scraper` ⇒ hay `extracted_at`).
 
 **Reglas** (`quality/rules.py`), calibradas con el histórico real:
@@ -66,6 +79,8 @@ IDs de filtro conocidos y reglas condicionales (`status=ok` ⇒ hay total; `sour
 | `R04_grupo_ausente` | grupo | warning | El filtro ha desaparecido de la página |
 | `R05_filtro_oculto` | grupo | info | Algún filtro ausente: InfoJobs oculta los que tienen 0 |
 | `R06_teletrabajo_descuadre` | grupo | warning | Σ teletrabajo se aleja del total más de máx(3, 5 %) |
+| `R07_fuentes_discrepan` | grupo | warning | La barra lateral y el estado embebido no coinciden (reconciliación; solo v2) |
+| `R08_provincias_incompletas` | grupo | warning | Σ de todas las provincias del estado embebido ≠ total (solo v2) |
 | `S01_hueco` | día | warning | Día sin ninguna ejecución válida |
 | `S02_sin_cambios` | día | info | Igual que el día anterior (domingo/lunes: fin de semana) |
 | `S03_salto_total` | día | warning | El total varía más de un 30 % |

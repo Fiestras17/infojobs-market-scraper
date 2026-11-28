@@ -89,11 +89,16 @@ Fuera del alcance: recuperar el dato de provincias (PR aparte justo después) y 
 
 - ~~2026-07-25 y 2026-07-26 idénticos~~: resuelto. Hay 12 días idénticos al anterior, todos domingo o lunes
   (el cron de las 02:00 UTC captura el fin de semana, sin ofertas nuevas). Es dato real → `S02_sin_cambios` (info).
-- 2026-11-28: **InfoJobs ha quitado el filtro de provincias de la barra lateral** (el HTML real solo trae
-  `check-country`; no hay `check-province--*`). El scraper antiguo guardó 0 en las 4 provincias (0 falso);
-  el nuevo parseo deja `null`. Pendiente: decidir cómo recuperar el dato (¿filtro tras elegir país? ¿otra
-  fuente en la página?) — PR aparte tras la fase 2. El 0 falso del 2026-11-28 ya queda marcado
-  (`R03_grupo_a_cero` → veredicto `partial`, `invalid_groups: [province]`).
+- ~~Provincias desaparecidas de la barra lateral (2026-11-28)~~: resuelto en `fix/provincias-initial-props`.
+  Investigación: el checkbox de España está `disabled` (no hay cascada país → provincias) y `#province_filter`
+  es en realidad el slider de experiencia (¡trampa para selectores por id!). El dato sigue en
+  `window.__INITIAL_PROPS__.aggregation.province` (15 provincias, mismos IDs, Σ = total). Las provincias se
+  leen de ahí; bronze pasa a `schema_version: 2` con `raw_aggregation`; contrato v1|v2; reglas
+  `R07_fuentes_discrepan` (reconciliación barra vs estado) y `R08_provincias_incompletas`.
+  Irrecuperable: el 2026-11-28 sigue `partial` (0 falso) y los días hasta el merge tendrán provincias `null`.
+- `raw_aggregation` trae también ciudades (`city`), categorías y estudios: disponibles para dbt sin re-scrapear.
+- La página trae 7 páginas de ofertas (`navigation.totalPages`) con detalle por oferta en el mismo JSON:
+  base para la ampliación "detalle de ofertas" si se decide hacerla.
 - ~~Distinguir filtro oculto de página rota~~: resuelto en la fase 2. Algún `null` en un grupo presente →
   `R05_filtro_oculto` (info, probable 0 real); todo el grupo `null` → `R04_grupo_ausente` (warning).
   Silver decidirá si convierte el `null` de R05 en 0.

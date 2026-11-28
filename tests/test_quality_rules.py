@@ -8,6 +8,8 @@ from quality.rules import (
     r04_grupo_ausente,
     r05_filtro_oculto,
     r06_teletrabajo_descuadre,
+    r07_fuentes_discrepan,
+    r08_provincias_incompletas,
     s01_huecos,
     s02_s03_contra_dia_anterior,
     s04_varias_ok,
@@ -114,3 +116,46 @@ def test_s03_normal_variation():
 def test_s04_several_ok_runs():
     assert s04_varias_ok(1) == []
     assert ids(s04_varias_ok(2)) == [("S04_varias_ok_mismo_dia", "info", None)]
+
+
+def agg(group_counts: dict) -> dict:
+    return {g: [{"value": k, "count": v} for k, v in c.items()] for g, c in group_counts.items()}
+
+
+MATCHING_AGG = agg(
+    {
+        "province": {"33": 50, "9": 20, "49": 10, "34": 5, "43": 15},  # Σ = 100 = total
+        "teleworking": {"3": 40, "2": 30, "1": 20, "4": 10},
+        "workday": {"1": 90, "10": 5, "5": 5},  # workday 3 = 0 omitido: InfoJobs no lista los ceros
+        "contractType": {"1": 80, "8": 20},
+    }
+)
+
+
+def test_check_record_with_matching_sources_is_clean():
+    assert check_record(make_parsed(), MATCHING_AGG) == []
+
+
+def test_r07_sources_disagree():
+    aggregation = {**MATCHING_AGG, **agg({"teleworking": {"3": 41, "2": 30, "1": 20, "4": 10}})}
+    issues = r07_fuentes_discrepan(make_parsed(), aggregation)
+    assert ids(issues) == [("R07_fuentes_discrepan", "warning", "teleworking")]
+    assert "3: barra=40 estado=41" in issues[0].message
+
+
+def test_r07_absent_counts_as_zero_on_both_sides():
+    parsed = make_parsed(workday=(90, 5, None, 5))  # barra: workday 3 oculto
+    assert r07_fuentes_discrepan(parsed, MATCHING_AGG) == []
+
+
+def test_r07_skips_v1_records_and_missing_groups():
+    assert r07_fuentes_discrepan(make_parsed(), None) == []
+    assert r07_fuentes_discrepan(make_parsed(), agg({"province": {"33": 100}})) == []
+
+
+def test_r08_provinces_must_add_up_to_total():
+    aggregation = agg({"province": {"33": 50, "9": 20}})
+    issues = r08_provincias_incompletas(make_parsed(total=100), aggregation)
+    assert ids(issues) == [("R08_provincias_incompletas", "warning", "province")]
+    assert r08_provincias_incompletas(make_parsed(total=100), MATCHING_AGG) == []
+    assert r08_provincias_incompletas(make_parsed(), None) == []

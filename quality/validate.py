@@ -99,7 +99,7 @@ def validate_file(path: Path, base_dir: Path) -> RecordResult:
 
     issues = _path_issues(path, ingest_date, record)
     if record.status == "ok":
-        issues += check_record(record.parsed.model_dump())
+        issues += check_record(record.parsed.model_dump(), record.raw_aggregation)
     return RecordResult(rel, ingest_date, record, issues)
 
 
