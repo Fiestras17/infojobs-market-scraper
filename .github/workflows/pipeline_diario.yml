@@ -29,7 +29,9 @@ jobs:
       - name: Instalar librerías y navegadores
         run: |
           pip install -r requirements.txt
-          playwright install --with-deps chromium
+          # Sin --with-deps: la imagen del runner ya trae las librerías del sistema, y con
+          # Playwright 1.41 el apt de Ubuntu 26.04 falla (pide libasound2, ahora libasound2t64).
+          playwright install chromium
 
       # Escribe siempre un fichero bronze (también si hay captcha o error)
       # y añade la fila al CSV legacy solo si la extracción es válida.
