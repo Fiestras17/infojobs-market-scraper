@@ -1,24 +1,24 @@
 {
   "rules_version": 2,
   "summary": {
-    "records": 135,
+    "records": 136,
     "records_by_source": {
       "backfill_csv": 127,
-      "scraper": 8
+      "scraper": 9
     },
     "records_by_verdict": {
       "partial": 1,
-      "valid": 134
+      "valid": 135
     },
     "scraper_runs_by_status": {
-      "ok": 8
+      "ok": 9
     },
     "scraper_success_rate": 1.0,
-    "days": 136,
+    "days": 137,
     "days_without_valid_data": 1,
     "issues_by_rule": {
       "R03_grupo_a_cero": 1,
-      "R05_filtro_oculto": 8,
+      "R05_filtro_oculto": 9,
       "S01_hueco": 1,
       "S02_sin_cambios": 12
     }
@@ -1438,6 +1438,23 @@
           "group": "workday"
         }
       ]
+    },
+    {
+      "path": "ingest_date=2026-12-08/run_20261208T125026Z.json",
+      "ingest_date": "2026-12-08",
+      "source": "scraper",
+      "status": "ok",
+      "extracted_at": "2026-12-08T12:50:26Z",
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": [
+        {
+          "rule_id": "R05_filtro_oculto",
+          "severity": "info",
+          "message": "workday: IDs ['3'] ausentes, probablemente 0 ofertas",
+          "group": "workday"
+        }
+      ]
     }
   ],
   "days": [
@@ -2210,6 +2227,11 @@
     {
       "date": "2026-12-07",
       "selected_record": "ingest_date=2026-12-07/run_20261207T105928Z.json",
+      "issues": []
+    },
+    {
+      "date": "2026-12-08",
+      "selected_record": "ingest_date=2026-12-08/run_20261208T125026Z.json",
       "issues": []
     }
   ]
