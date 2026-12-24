@@ -1,0 +1,484 @@
+{
+  "schema_version": 2,
+  "source": "scraper",
+  "extracted_at": "2026-12-24T08:19:14Z",
+  "url": "https://www.infojobs.net/ofertas-trabajo/data-engineer",
+  "final_url": "https://www.infojobs.net/ofertas-trabajo/data-engineer",
+  "scraper_version": "73af43f3445f8fe53f84baa5a742a1c3a669b4e7",
+  "status": "ok",
+  "error": null,
+  "raw_texts": {
+    "total": "85 ofertas de data engineer en todas las ubicaciones",
+    "check-teleworking--3": "( 41 )",
+    "check-teleworking--2": "( 22 )",
+    "check-teleworking--1": "( 13 )",
+    "check-teleworking--4": "( 8 )",
+    "check-workday--1": "( 83 )",
+    "check-workday--10": "( 2 )",
+    "check-workday--3": null,
+    "check-workday--5": null,
+    "check-contractType--1": "( 81 )"
+  },
+  "parsed": {
+    "total": 85,
+    "province": {
+      "33": 44,
+      "9": 19,
+      "49": null,
+      "34": 3
+    },
+    "teleworking": {
+      "3": 41,
+      "2": 22,
+      "1": 13,
+      "4": 8
+    },
+    "workday": {
+      "1": 83,
+      "10": 2,
+      "3": null,
+      "5": null
+    },
+    "contractType": {
+      "1": 81
+    }
+  },
+  "raw_aggregation": {
+    "province": [
+      {
+        "value": "33",
+        "label": "Madrid",
+        "count": 44,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/madrid"
+      },
+      {
+        "value": "9",
+        "label": "Barcelona",
+        "count": 19,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/barcelona"
+      },
+      {
+        "value": "34",
+        "label": "Málaga",
+        "count": 3,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/malaga"
+      },
+      {
+        "value": "4",
+        "label": "Alicante/Alacant",
+        "count": 3,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/alicante-alacant"
+      },
+      {
+        "value": "43",
+        "label": "Sevilla",
+        "count": 3,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/sevilla"
+      },
+      {
+        "value": "11",
+        "label": "Cáceres",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/caceres"
+      },
+      {
+        "value": "29",
+        "label": "La Rioja",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/la-rioja"
+      },
+      {
+        "value": "36",
+        "label": "Murcia",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/murcia"
+      },
+      {
+        "value": "53",
+        "label": "Zaragoza",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/zaragoza"
+      },
+      {
+        "value": "19",
+        "label": "Girona",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/girona"
+      },
+      {
+        "value": "21",
+        "label": "Granada",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/granada"
+      },
+      {
+        "value": "37",
+        "label": "Navarra",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/navarra"
+      },
+      {
+        "value": "45",
+        "label": "Tarragona",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/tarragona"
+      },
+      {
+        "value": "48",
+        "label": "Toledo",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/toledo"
+      }
+    ],
+    "city": [
+      {
+        "value": "Madrid",
+        "label": "Madrid",
+        "count": 40,
+        "order": 1
+      },
+      {
+        "value": "Barcelona",
+        "label": "Barcelona",
+        "count": 16,
+        "order": 1
+      },
+      {
+        "value": "Málaga",
+        "label": "Málaga",
+        "count": 3,
+        "order": 1
+      },
+      {
+        "value": "Sevilla",
+        "label": "Sevilla",
+        "count": 3,
+        "order": 1
+      },
+      {
+        "value": "Las Rozas de Madrid",
+        "label": "Las Rozas de Madrid",
+        "count": 2,
+        "order": 1
+      },
+      {
+        "value": "Murcia",
+        "label": "Murcia",
+        "count": 2,
+        "order": 1
+      },
+      {
+        "value": "Agoncillo",
+        "label": "Agoncillo",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Alcoy/Alcoi",
+        "label": "Alcoy/Alcoi",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Alicante/Alacant",
+        "label": "Alicante/Alacant",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Almaraz",
+        "label": "Almaraz",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Cornellà de Llobregat",
+        "label": "Cornellà de Llobregat",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Cáceres",
+        "label": "Cáceres",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "El Burgo de Ebro",
+        "label": "El Burgo de Ebro",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Elche/Elx",
+        "label": "Elche/Elx",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Galapagar",
+        "label": "Galapagar",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Girona",
+        "label": "Girona",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Granada",
+        "label": "Granada",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Illescas",
+        "label": "Illescas",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Logroño",
+        "label": "Logroño",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Pamplona/Iruña",
+        "label": "Pamplona/Iruña",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Sabadell",
+        "label": "Sabadell",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Sant Cugat del Vallès",
+        "label": "Sant Cugat del Vallès",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Vila-Seca",
+        "label": "Vila-Seca",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Villanueva de la Cañada",
+        "label": "Villanueva de la Cañada",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "Zaragoza",
+        "label": "Zaragoza",
+        "count": 1,
+        "order": 1
+      }
+    ],
+    "teleworking": [
+      {
+        "value": "3",
+        "label": "Híbrido",
+        "count": 41,
+        "order": 1
+      },
+      {
+        "value": "2",
+        "label": "Solo teletrabajo",
+        "count": 22,
+        "order": 1
+      },
+      {
+        "value": "1",
+        "label": "Presencial",
+        "count": 13,
+        "order": 1
+      },
+      {
+        "value": "4",
+        "label": "Sin especificar",
+        "count": 8,
+        "order": 1
+      }
+    ],
+    "category": [
+      {
+        "value": "150",
+        "label": "Informática y telecomunicaciones",
+        "count": 71,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/informatica-telecomunicaciones"
+      },
+      {
+        "value": "80",
+        "label": "Ingenieros y técnicos",
+        "count": 4,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/ingenieros-tecnicos"
+      },
+      {
+        "value": "10",
+        "label": "Administración de empresas",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/administracion-empresas"
+      },
+      {
+        "value": "190",
+        "label": "Comercial y ventas",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/comercial-ventas"
+      },
+      {
+        "value": "30",
+        "label": "Calidad, producción e I+D",
+        "count": 2,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/calidad-produccion-id"
+      },
+      {
+        "value": "180",
+        "label": "Otros",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/otros"
+      },
+      {
+        "value": "40",
+        "label": "Compras, logística y almacén",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/compras-logistica-almacen"
+      },
+      {
+        "value": "50",
+        "label": "Diseño y artes gráficas",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/diseno-artes-graficas"
+      },
+      {
+        "value": "70",
+        "label": "Finanzas y banca",
+        "count": 1,
+        "order": 1,
+        "semanticLink": "/ofertas-trabajo/finanzas-banca"
+      }
+    ],
+    "education": [
+      {
+        "value": "60",
+        "label": "Ciclo Formativo Grado Superior",
+        "count": 30,
+        "order": 1
+      },
+      {
+        "value": "125",
+        "label": "Grado",
+        "count": 29,
+        "order": 1
+      },
+      {
+        "value": "35",
+        "label": "Ciclo Formativo Grado Medio",
+        "count": 12,
+        "order": 1
+      },
+      {
+        "value": "120",
+        "label": "Ingeniería Técnica",
+        "count": 5,
+        "order": 1
+      },
+      {
+        "value": "20",
+        "label": "Educación Secundaria Obligatoria",
+        "count": 4,
+        "order": 1
+      },
+      {
+        "value": "10",
+        "label": "Sin estudios",
+        "count": 3,
+        "order": 1
+      },
+      {
+        "value": "130",
+        "label": "Ingeniería Superior",
+        "count": 2,
+        "order": 1
+      }
+    ],
+    "workday": [
+      {
+        "value": "1",
+        "label": "Completa",
+        "count": 83,
+        "order": 1
+      },
+      {
+        "value": "10",
+        "label": "Indiferente",
+        "count": 2,
+        "order": 1
+      }
+    ],
+    "contractType": [
+      {
+        "value": "1",
+        "label": "Indefinido",
+        "count": 81,
+        "order": 1
+      },
+      {
+        "value": "8",
+        "label": "De duración determinada",
+        "count": 2,
+        "order": 1
+      },
+      {
+        "value": "3",
+        "label": "Formativo",
+        "count": 1,
+        "order": 1
+      },
+      {
+        "value": "5",
+        "label": "Otros contratos",
+        "count": 1,
+        "order": 1
+      }
+    ],
+    "segment": [],
+    "country": [
+      {
+        "value": "17",
+        "label": "España",
+        "count": 85,
+        "order": 1
+      }
+    ]
+  }
+}
