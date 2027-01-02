@@ -1,26 +1,26 @@
 {
   "rules_version": 2,
   "summary": {
-    "records": 160,
+    "records": 161,
     "records_by_source": {
       "backfill_csv": 127,
-      "scraper": 33
+      "scraper": 34
     },
     "records_by_verdict": {
       "partial": 1,
-      "valid": 159
+      "valid": 160
     },
     "scraper_runs_by_status": {
-      "ok": 33
+      "ok": 34
     },
     "scraper_success_rate": 1.0,
-    "days": 161,
+    "days": 162,
     "days_without_valid_data": 1,
     "issues_by_rule": {
       "R03_grupo_a_cero": 1,
-      "R05_filtro_oculto": 48,
+      "R05_filtro_oculto": 50,
       "S01_hueco": 1,
-      "S02_sin_cambios": 15
+      "S02_sin_cambios": 16
     }
   },
   "records": [
@@ -1953,6 +1953,29 @@
           "group": "workday"
         }
       ]
+    },
+    {
+      "path": "ingest_date=2027-01-02/run_20270102T084816Z.json",
+      "ingest_date": "2027-01-02",
+      "source": "scraper",
+      "status": "ok",
+      "extracted_at": "2027-01-02T08:48:16Z",
+      "verdict": "valid",
+      "invalid_groups": [],
+      "issues": [
+        {
+          "rule_id": "R05_filtro_oculto",
+          "severity": "info",
+          "message": "province: IDs ['49'] ausentes, probablemente 0 ofertas",
+          "group": "province"
+        },
+        {
+          "rule_id": "R05_filtro_oculto",
+          "severity": "info",
+          "message": "workday: IDs ['3', '5'] ausentes, probablemente 0 ofertas",
+          "group": "workday"
+        }
+      ]
     }
   ],
   "days": [
@@ -2864,6 +2887,18 @@
     {
       "date": "2027-01-01",
       "selected_record": "ingest_date=2027-01-01/run_20270101T091936Z.json",
+      "issues": [
+        {
+          "rule_id": "S02_sin_cambios",
+          "severity": "info",
+          "message": "idéntico al día válido anterior (día laborable: revisar)",
+          "group": null
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "selected_record": "ingest_date=2027-01-02/run_20270102T084816Z.json",
       "issues": [
         {
           "rule_id": "S02_sin_cambios",
